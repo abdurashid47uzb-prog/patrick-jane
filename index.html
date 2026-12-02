@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Patrick Jane — The Mentalist. Observation, psychology, memory and logical thinking.">
+    <title>Patrick Jane | The Mentalist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+    <div class="page-loader" id="loader">
+        <div class="loader-content">
+            <span class="loader-mark">PJ</span>
+            <span class="loader-line"></span>
+            <p>READING YOUR MIND...</p>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">PJ</span>
+                <span class="logo-text">
+                    <strong>PATRICK JANE</strong>
+                    <small>THE MENTALIST</small>
+                </span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#home" data-i18n="navHome">Bosh sahifa</a>
+                <a href="#about" data-i18n="navAbout">U haqida</a>
+                <a href="#skills" data-i18n="navSkills">Usullar</a>
+                <a href="#gallery" data-i18n="navGallery">Galereya</a>
+                <a href="#videos" data-i18n="navVideos">Videolar</a>
+                <a href="#training" data-i18n="navTraining">Mashqlar</a>
+            </nav>
+
+            <div class="nav-actions">
+                <select id="languageSelect" aria-label="Language">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="eyebrow" data-i18n="heroEyebrow">
+                        THE ART OF OBSERVATION
+                    </span>
+
+                    <h1>
+                        THE
+                        <span>MENTALIST</span>
+                    </h1>
+
+                    <h2 data-i18n="heroName">Patrick Jane dunyosiga xush kelibsiz</h2>
+
+                    <p data-i18n="heroText">
+                        Haqiqiy sir — odamlarning aytgan gaplarida emas,
+                        ular sezmasdan ko‘rsatib qo‘ygan detallaridadir.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#skills" class="btn btn-primary" data-i18n="heroButton">
+                            Usullarni o‘rganish
+                        </a>
+                        <a href="#videos" class="btn btn-outline" data-i18n="watchButton">
+                            Videolarni ko‘rish
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>07</strong>
+                            <span data-i18n="statSeasons">Fasl</span>
+                        </div>
+                        <div>
+                            <strong>151</strong>
+                            <span data-i18n="statEpisodes">Qism</span>
+                        </div>
+                        <div>
+                            <strong>01</strong>
+                            <span data-i18n="statMind">Bir aql</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-portrait">
+                    <div class="portrait-frame">
+                        <img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Baker_on_set.jpg"
+                            alt="Simon Baker, The Mentalist"
+                        >
+                    </div>
+                    <div class="portrait-label">
+                        <span>01 / THE MENTALIST</span>
+                        <strong>PATRICK JANE</strong>
+                    </div>
+                    <div class="portrait-decoration"></div>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>OBSERVE</span>
+                <span class="hero-bottom-line"></span>
+                <span>ANALYZE</span>
+                <span class="hero-bottom-line"></span>
+                <span>UNDERSTAND</span>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <div class="quote-mark">“</div>
+                <p data-i18n="quote">
+                    Odamlar ko‘pincha haqiqatni yashirishga urinadi,
+                    ammo kichik detallar ko‘p narsani aytib beradi.
+                </p>
+                <span>— PATRICK JANE STYLE</span>
+            </div>
+        </section>
+
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label" data-i18n="aboutLabel">01 — CHARACTER</span>
+                    <h2 data-i18n="aboutTitle">Patrick Jane kim?</h2>
+                    <p data-i18n="aboutSubtitle">
+                        Oddiy ko‘rinadigan, ammo tafsilotlarni o‘tkazib yubormaydigan inson.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image reveal">
+                        <img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Baker.jpg"
+                            alt="Simon Baker portrait"
+                        >
+                        <div class="about-image-caption">
+                            <span>THE MAN BEHIND THE MIND</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal">
+                        <span class="gold-label">PATRICK JANE</span>
+                        <h3 data-i18n="aboutHeading">
+                            U odamlarni tinglashdan ko‘ra, kuzatishni yaxshi biladi.
+                        </h3>
+                        <p data-i18n="aboutText">
+                            Patrick Jane — The Mentalist serialining bosh qahramoni.
+                            U ilgari o‘zini ekstrasens sifatida ko‘rsatgan, keyinchalik
+                            California Bureau of Investigation tashkilotiga maslahatchi
+                            bo‘lib ishlagan. Uning asosiy vositalari kuzatuvchanlik,
+                            psixologiya, xotira va mantiqiy fikrlashdir.
+                        </p>
+
+                        <div class="about-facts">
+                            <div>
+                                <span>01</span>
+                                <strong data-i18n="factOne">Kuchli kuzatuvchanlik</strong>
+                            </div>
+                            <div>
+                                <span>02</span>
+                                <strong data-i18n="factTwo">Ajoyib xotira</strong>
+                            </div>
+                            <div>
+                                <span>03</span>
+                                <strong data-i18n="factThree">Mantiqiy tahlil</strong>
+                            </div>
+                            <div>
+                                <span>04</span>
+                                <strong data-i18n="factFour">Sahna fokuslari</strong>
+                            </div>
+                        </div>
+
+                        <a class="text-link" href="https://en.wikipedia.org/wiki/Patrick_Jane" target="_blank" rel="noopener">
+                            <span data-i18n="readMore">Batafsil ma'lumot</span> ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section-padding" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label" data-i18n="skillsLabel">02 — KNOWLEDGE</span>
+                    <h2 data-i18n="skillsTitle">Mentalist usullari</h2>
+                    <p data-i18n="skillsSubtitle">
+                        Sirli ko‘ringan qobiliyatlarning ortidagi haqiqiy ko‘nikmalar.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">01</span>
+                        <div class="skill-symbol">◉</div>
+                        <h3 data-i18n="skill1Title">Observation</h3>
+                        <p data-i18n="skill1Text">
+                            Atrofdagi mayda detallar, kiyim, buyumlar va vaziyatdagi
+                            o‘zgarishlarga e'tibor berish.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag1">Kuzatuvchanlik</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">02</span>
+                        <div class="skill-symbol">⌁</div>
+                        <h3 data-i18n="skill2Title">Body Language</h3>
+                        <p data-i18n="skill2Text">
+                            Tana harakatlari va yuz ifodalarini vaziyat bilan birga
+                            ehtiyotkorlik bilan tahlil qilish.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag2">Tana tili</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">03</span>
+                        <div class="skill-symbol">◇</div>
+                        <h3 data-i18n="skill3Title">Deduction</h3>
+                        <p data-i18n="skill3Text">
+                            Dalillarni solishtirish va mavjud ma'lumotlardan
+                            mantiqiy xulosa chiqarish.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag3">Mantiq</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">04</span>
+                        <div class="skill-symbol">✧</div>
+                        <h3 data-i18n="skill4Title">Cold Reading</h3>
+                        <p data-i18n="skill4Text">
+                            Umumiy kuzatuvlar va suhbatdan olingan ma'lumotlar
+                            asosida taxminlar yaratish.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag4">Suhbat tahlili</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">05</span>
+                        <div class="skill-symbol">▤</div>
+                        <h3 data-i18n="skill5Title">Memory Palace</h3>
+                        <p data-i18n="skill5Text">
+                            Ma'lumotlarni tanish joylar va tasvirlar bilan bog‘lab
+                            eslab qolish texnikasi.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag5">Xotira</span>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-number">06</span>
+                        <div class="skill-symbol">♧</div>
+                        <h3 data-i18n="skill6Title">Misdirection</h3>
+                        <p data-i18n="skill6Text">
+                            Sahna san'atida tomoshabin diqqatini boshqa tomonga
+                            yo‘naltirish usuli.
+                        </p>
+                        <span class="skill-tag" data-i18n="skillTag6">Sahna san'ati</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="observation-section section-padding">
+            <div class="container observation-grid">
+                <div class="observation-content reveal">
+                    <span class="section-label" data-i18n="observationLabel">03 — THINK DIFFERENTLY</span>
+                    <h2 data-i18n="observationTitle">
+                        Boshqalar ko‘rmagan narsani payqang.
+                    </h2>
+                    <p data-i18n="observationText">
+                        Kuzatuvchanlik tug‘ma sehr emas. Bu mashq qilish orqali
+                        rivojlantiriladigan ko‘nikma. Avval atrofga qarang,
+                        keyin tafsilotlarni eslab ko‘ring.
+                    </p>
+                    <a href="#training" class="btn btn-primary" data-i18n="practiceButton">
+                        Mashqni boshlash
+                    </a>
+                </div>
+
+                <div class="observation-visual reveal">
+                    <div class="observation-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85"
+                            alt="Mysterious night sky"
+                        >
+                    </div>
+                    <div class="observation-stamp">
+                        <span>NOTICE</span>
+                        <strong>EVERY<br>DETAIL</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label" data-i18n="galleryLabel">04 — VISUAL ARCHIVE</span>
+                    <h2 data-i18n="galleryTitle">Patrick Jane galereyasi</h2>
+                    <p data-i18n="gallerySubtitle">
+                        Serialdan ilhomlangan vizual to‘plam.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-large reveal">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Baker_on_set.jpg" alt="Patrick Jane actor">
+                        <span>01 — THE FACE</span>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=900&q=85" alt="Books">
+                        <span>02 — KNOWLEDGE</span>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=85" alt="Art">
+                        <span>03 — DETAILS</span>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Landscape">
+                        <span>04 — OBSERVATION</span>
+                    </div>
+                    <div class="gallery-item gallery-wide reveal">
+                        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85" alt="Night">
+                        <span>05 — THE UNKNOWN</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="videos section-padding" id="videos">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label" data-i18n="videosLabel">05 — VIDEO ROOM</span>
+                    <h2 data-i18n="videosTitle">Video va editlar</h2>
+                    <p data-i18n="videosSubtitle">
+                        Patrick Jane haqidagi videolar va serial lavhalari.
+                    </p>
+                </div>
+
+                <div class="featured-video reveal">
+                    <div class="video-frame">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/xz_Jqj4kfQI"
+                            title="The Mentalist video"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <span>FEATURED VIDEO</span>
+                        <h3>The Mentalist — Red Dawn Promo</h3>
+                        <p data-i18n="featuredVideoText">
+                            The Mentalist serialidan rasmiy promo lavha.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="video-cards">
+                    <a class="video-card reveal" href="https://www.youtube.com/results?search_query=Patrick+Jane+best+moments+edit" target="_blank" rel="noopener">
+                        <div class="video-card-image">
+                            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Baker.jpg" alt="Patrick Jane edit">
+                            <span class="play-icon">▶</span>
+                        </div>
+                        <div class="video-card-info">
+                            <span>01 / EDIT</span>
+                            <h3>Patrick Jane Best Moments</h3>
+                            <p data-i18n="videoOpen">YouTube'da ko‘rish ↗</p>
+                        </div>
+                    </a>
+
+                    <a class="video-card reveal" href="https://www.youtube.com/results?search_query=Patrick+Jane+genius+moments+The+Mentalist" target="_blank" rel="noopener">
+                        <div class="video-card-image">
+                            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="Genius moments">
+                            <span class="play-icon">▶</span>
+                        </div>
+                        <div class="video-card-info">
+                            <span>02 / MOMENTS</span>
+                            <h3>Patrick Jane Genius Moments</h3>
+                            <p data-i18n="videoOpen">YouTube'da ko‘rish ↗</p>
+                        </div>
+                    </a>
+
+                    <a class="video-card reveal" href="https://www.youtube.com/results?search_query=The+Mentalist+Patrick+Jane+fan+edit" target="_blank" rel="noopener">
+                        <div class="video-card-image">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85" alt="Mentalist edits">
+                            <span class="play-icon">▶</span>
+                        </div>
+                        <div class="video-card-info">
+                            <span>03 / FAN EDIT</span>
+                            <h3>The Mentalist Cinematic Edits</h3>
+                            <p data-i18n="videoOpen">YouTube'da ko‘rish ↗</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+<section class="edits-section" id="edits">
+    <div class="edits-container">
+        <div class="edits-heading">
+            <span class="edits-subtitle">PATRICK JANE COLLECTION</span>
+            <h2>Video <span>Edits</span></h2>
+            <p>Patrick Jane olamidan tanlangan videolar</p>
+        </div>
+
+        <div class="edits-grid">
+            <div class="edit-card">
+                <div class="edit-video">
+                    <iframe
+                        src="https://www.instagram.com/reel/Dbidj3XIJ8W/embed"
+                        title="Patrick Jane Edit 1"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <h3>Patrick Jane — Edit 01</h3>
+                <a href="https://www.instagram.com/reel/Dbidj3XIJ8W/" target="_blank" rel="noopener">Instagramda ko‘rish</a>
+            </div>
+
+            <div class="edit-card">
+                <div class="edit-video">
+                    <iframe
+                        src="https://www.instagram.com/reel/DcvirsUoxPS/embed"
+                        title="Patrick Jane Edit 2"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <h3>Patrick Jane — Edit 02</h3>
+                <a href="https://www.instagram.com/reel/DcvirsUoxPS/" target="_blank" rel="noopener">Instagramda ko‘rish</a>
+            </div>
+
+            <div class="edit-card">
+                <div class="edit-video">
+                    <iframe
+                        src="https://www.instagram.com/reel/DctHRzxIc9y/embed"
+                        title="Patrick Jane Edit 3"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <h3>Patrick Jane — Edit 03</h3>
+                <a href="https://www.instagram.com/reel/DctHRzxIc9y/" target="_blank" rel="noopener">Instagramda ko‘rish</a>
+            </div>
+
+            <div class="edit-card">
+                <div class="edit-video">
+                    <iframe
+                        src="https://www.instagram.com/reel/DctwgJ6I73N/embed"
+                        title="Patrick Jane Edit 4"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <h3>Patrick Jane — Edit 04</h3>
+                <a href="https://www.instagram.com/reel/DctwgJ6I73N/" target="_blank" rel="noopener">Instagramda ko‘rish</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+        <section class="training section-padding" id="training">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label" data-i18n="trainingLabel">06 — TRAIN YOUR MIND</span>
+                    <h2 data-i18n="trainingTitle">Mentalist mashqlari</h2>
+                    <p data-i18n="trainingSubtitle">
+                        O‘zingizning kuzatuvchanligingiz va mantiqiy fikrlashingizni sinab ko‘ring.
+                    </p>
+                </div>
+
+                <div class="training-box reveal">
+                    <div class="training-top">
+                        <span>MENTAL TEST / 01</span>
+                        <span class="test-status" id="testStatus">READY</span>
+                    </div>
+
+                    <div class="test-content">
+                        <div class="test-icon">?</div>
+                        <h3 id="questionTitle">Kuzatuvchanlik testi</h3>
+                        <p id="questionText">
+                            Stol ustida 3 ta kitob, 2 ta qalam va 1 ta chashka bor.
+                            Jami nechta buyum bor?
+                        </p>
+
+                        <div class="test-options" id="testOptions">
+                            <button class="test-option" data-answer="5">5</button>
+                            <button class="test-option" data-answer="6">6</button>
+                            <button class="test-option" data-answer="7">7</button>
+                            <button class="test-option" data-answer="8">8</button>
+                        </div>
+
+                        <div class="test-result" id="testResult" aria-live="polite"></div>
+
+                        <button class="btn btn-primary next-question" id="nextQuestion" hidden data-i18n="nextQuestion">
+                            Keyingi savol
+                        </button>
+                    </div>
+
+                    <div class="training-footer">
+                        <span data-i18n="trainingFooter">DIQQAT — MANTIQ — XOTIRA</span>
+                        <span id="questionCounter">01 / 05</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-quote">
+            <div class="final-quote-overlay"></div>
+            <div class="container final-quote-content reveal">
+                <span>THE MENTALIST</span>
+                <h2 data-i18n="finalQuote">
+                    Eng katta sir — e'tibor bermayotgan detallaringizda.
+                </h2>
+                <a href="#home" class="btn btn-outline" data-i18n="backTop">
+                    Yuqoriga qaytish ↑
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">
+                <span class="logo-icon">PJ</span>
+                <span class="logo-text">
+                    <strong>PATRICK JANE</strong>
+                    <small>THE MENTALIST</small>
+                </span>
+            </a>
+
+            <p data-i18n="footerText">
+                Kuzating. Tahlil qiling. O‘rganing.
+            </p>
+
+            <div class="footer-links">
+                <a href="#about">ABOUT</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#videos">VIDEOS</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 PATRICK JANE — THE MENTALIST</p>
+            <p>INSPIRED BY THE MENTALIST TV SERIES</p>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
